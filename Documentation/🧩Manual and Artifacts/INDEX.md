@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — MANAGEMENT.DataMigration |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.DataMigration — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — MANAGEMENT.DataMigration |
 <!-- /wiki:index -->
