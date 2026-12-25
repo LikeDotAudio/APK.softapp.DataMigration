@@ -9,5 +9,6 @@ How to use it and how it is built.
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — MANAGEMENT.DataMigration |
 | [INTERFACES.md](INTERFACES.md) | APK.softapp.DataMigration — interfaces and deployment |
+| [MANUAL.md](MANUAL.md) | Manual: Data Migration |
 | [SMOKE.md](SMOKE.md) | Smoke test — MANAGEMENT.DataMigration |
 <!-- /wiki:index -->
